@@ -1,0 +1,4 @@
+{"debug":"Calling MCP tool: create_apps","timestamp":"2026-02-19T16:30:39.912Z","sessionId":"0fa2fa23-61d7-4b4b-93d3-93ffa9b98a64","cwd":"/home/user/app"}
+{"debug":"Tool 'create_apps' completed successfully in 2s","timestamp":"2026-02-19T16:30:42.316Z","sessionId":"0fa2fa23-61d7-4b4b-93d3-93ffa9b98a64","cwd":"/home/user/app"}
+{"debug":"Calling MCP tool: generate_typescript","timestamp":"2026-02-19T16:30:45.045Z","sessionId":"0fa2fa23-61d7-4b4b-93d3-93ffa9b98a64","cwd":"/home/user/app"}
+{"debug":"Tool 'generate_typescript' completed successfully in 20ms","timestamp":"2026-02-19T16:30:45.065Z","sessionId":"0fa2fa23-61d7-4b4b-93d3-93ffa9b98a64","cwd":"/home/user/app"}
